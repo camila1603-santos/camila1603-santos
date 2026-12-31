@@ -28,5 +28,5 @@ I work in software quality for large financial institutions, with a focus on tes
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:camila1603.santos@gmail.com)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=camila1603-santos&show_icons=true&theme=radical" alt="Camila's GitHub Stats" />
+  <img src="./profile/stats.svg" alt="Camila's GitHub Stats" />
 </p>

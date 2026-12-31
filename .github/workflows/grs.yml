@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: readme-tools/github-readme-stats-action@v1
+      - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
           options: username=camila1603-santos&show_icons=true&theme=radical
